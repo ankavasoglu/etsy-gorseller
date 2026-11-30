@@ -1,0 +1,3 @@
+Her siparis icin bir klasor: tisort/siparisler/<SIPARIS-NO>/girdi.jpg (veya png/heic)
+Istege bagli ayar.json: {"arka_plan_sil": true, "genislik_inc": 11, "konum": "orta"}  (konum "cep" = sol gogus 3.5 inc)
+Yukleyince Action baski.png (4500x5400, 300 dpi, seffaf), onizleme.jpg ve rapor.txt uretir.
