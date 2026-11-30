@@ -82,6 +82,15 @@ def place(mock, design, quad, opacity=0.96, warp_px=6):
     return Image.fromarray((np.clip(out, 0, 1) * 255).astype(np.uint8))
 
 
+def load_mock(mk):
+    """Mockup'i en az OUT boyuna buyutur, alanlari da ayni oranda olcekler (tasarim net kalsin)."""
+    img = Image.open(os.path.join(T, "mockuplar", mk["dosya"])).convert("RGB")
+    k = max(1.0, OUT / min(img.size))
+    if k > 1:
+        img = img.resize((round(img.width * k), round(img.height * k)), Image.LANCZOS)
+    return img, [[(x * k, y * k) for x, y in q] for q in mk["alanlar"]]
+
+
 def square(img, size=OUT):
     w, h = img.size
     s = min(w, h)
@@ -263,9 +272,9 @@ def build(sku, cfg, mocks, kapak=None, idx=0):
             name = kind.split(":", 1)[1]
             use_ornek = isinstance(item, dict) and item.get("ornek")
             mk = mocks[name]
-            img = Image.open(os.path.join(T, "mockuplar", mk["dosya"]))
-            for quad in mk["alanlar"]:  # bir fotografta birden fazla tisort olabilir
-                img = place(img, pick(mk, use_ornek), [tuple(p) for p in quad])
+            img, alanlar = load_mock(mk)
+            for quad in alanlar:  # bir fotografta birden fazla tisort olabilir
+                img = place(img, pick(mk, use_ornek), quad)
             img = square(img)
             if isinstance(item, dict) and item.get("rozet"):
                 img = badge(img)
@@ -274,11 +283,11 @@ def build(sku, cfg, mocks, kapak=None, idx=0):
         elif kind == "nasil":
             nm = cfg.get("nasil_mockup") or next(n for n, m in mocks.items() if m.get("tur") == "ic")
             mk = mocks[nm]
-            base = Image.open(os.path.join(T, "mockuplar", mk["dosya"]))
+            base, alanlar = load_mock(mk)
             b, a = base.copy(), base.copy()
-            for q in mk["alanlar"]:
-                b = place(b, pick(mk, False), [tuple(p) for p in q])
-                a = place(a, pick(mk, True), [tuple(p) for p in q])
+            for q in alanlar:
+                b = place(b, pick(mk, False), q)
+                a = place(a, pick(mk, True), q)
             save(how_to(sku, cfg, b, a))
         elif kind == "renk":
             save(color_chart(os.path.join(T, "tablolar", cfg.get("renk_tablosu", "renkler.csv"))))
