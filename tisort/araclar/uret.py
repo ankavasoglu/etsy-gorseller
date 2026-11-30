@@ -205,7 +205,24 @@ def load_json(p):
     return json.load(open(os.path.join(T, p), encoding="utf-8"))
 
 
-def build(sku, cfg, mocks, kapak=None):
+VARSAYILAN_SIRA = [
+    {"tip": "kapak", "rozet": True},
+    "urun:tshirt", "urun:sweatshirt", "urun:hoodie",
+    "grup:aile", "grup:etkinlik",
+    "nasil", "renk", "beden",
+]
+
+
+def secici(mocks, idx):
+    """urun:<tip> / grup:<tip> icin ic mockup secer; urunden urune donusumlu."""
+    def sec(anahtar, deger):
+        aday = sorted(n for n, m in mocks.items() if m.get("tur") == "ic" and m.get(anahtar) == deger)
+        return aday[idx % len(aday)] if aday else None
+    return sec
+
+
+def build(sku, cfg, mocks, kapak=None, idx=0):
+    sec = secici(mocks, idx)
     out_dir = os.path.join(KOK, sku)
     os.makedirs(out_dir, exist_ok=True)
     nd = lambda k: normalize_design(os.path.join(T, "tasarimlar", cfg[k])) if cfg.get(k) else None
@@ -226,8 +243,16 @@ def build(sku, cfg, mocks, kapak=None):
         return p
 
     placed = {}
-    for item in cfg["gorseller"]:
+    for item in cfg.get("gorseller") or VARSAYILAN_SIRA:
         kind = item if isinstance(item, str) else item["tip"]
+        ekstra = {} if isinstance(item, str) else {k: v for k, v in item.items() if k != "tip"}
+        if kind.startswith(("urun:", "grup:")):
+            anahtar, deger = kind.split(":", 1)
+            nm = sec(anahtar, deger)
+            if not nm:
+                print(sku, f"not: {kind} icin mockup yok, atlandi")
+                continue
+            item, kind = {"tip": "mockup:" + nm, **ekstra}, "mockup:" + nm
         if kind == "kapak":
             if not kapak:
                 print(sku, "UYARI: bos kapak mockup'i kalmadi, atlandi")
@@ -271,18 +296,22 @@ def build(sku, cfg, mocks, kapak=None):
 def main(args):
     urunler = load_json("urunler.json")
     mocks = load_json("mockuplar.json")
-    # kapaklar: her urune farkli bir kapak mockup'i (elle verilen once ayrilir)
+    # kapaklar: her urune farkli bir kapak; sirayla tisort / sweatshirt donusumlu
     havuz = sorted(n for n, m in mocks.items() if m.get("tur") == "kapak")
     skus = [k for k in urunler if not k.startswith("_")]
     kapak = {k: urunler[k]["kapak"] for k in skus if urunler[k].get("kapak")}
     bos = [n for n in havuz if n not in kapak.values()]
-    for k in skus:
-        if k not in kapak and bos:
-            kapak[k] = bos.pop(0)
-    for sku in skus:
+    for i, k in enumerate(skus):
+        if k in kapak or not bos:
+            continue
+        ister = "tshirt" if i % 2 == 0 else "sweatshirt"
+        uygun = [n for n in bos if mocks[n].get("urun") == ister] or bos
+        kapak[k] = uygun[0]
+        bos.remove(uygun[0])
+    for i, sku in enumerate(skus):
         if args and sku not in args:
             continue
-        build(sku, urunler[sku], mocks, kapak.get(sku))
+        build(sku, urunler[sku], mocks, kapak.get(sku), i)
 
 
 if __name__ == "__main__":

@@ -27,3 +27,7 @@ Etsy taslağı bu dosyaları raw.githubusercontent.com adresinden çeker (H1-20 
 farklı bir kapak otomatik atanır (vitrinde iki ilan aynı görünmez). Elle seçmek için ürüne
 `"kapak": "k03"` yazılır. `"tur": "ic"` fotoğraflar iç görsellerdir, ilanlar arasında tekrar edebilir.
 Koyu tişörtler (`"koyu": true`) için ürünün `tasarim_koyu` dosyası (açık renkli yazı) kullanılır.
+
+## Sabit sıra (urunler.json'da "gorseller" yazılmazsa)
+kapak (tişört/sweatshirt dönüşümlü) → urun:tshirt → urun:sweatshirt → urun:hoodie → grup:aile → grup:etkinlik → nasil → renk → beden.
+İç mockup'lar `mockuplar.json`'da `"urun"` ya da `"grup"` etiketiyle seçilir, birden fazla varsa ürünler arasında dönüşümlü kullanılır.

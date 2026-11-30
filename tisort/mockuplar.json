@@ -22,7 +22,8 @@
         ]
       ]
     ],
-    "tur": "kapak"
+    "tur": "kapak",
+    "urun": "tshirt"
   },
   "test-ic": {
     "dosya": "test-flatlay.jpg",
@@ -47,6 +48,7 @@
         ]
       ]
     ],
-    "tur": "ic"
+    "tur": "ic",
+    "urun": "tshirt"
   }
 }
