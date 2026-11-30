@@ -1,0 +1,5 @@
+girdi: girdi.jpg 600x450 px
+baski genisligi: 11.0 inc, konum: orta
+orijinal dosyanin efektif cozunurlugu: 28 dpi
+buyutme: Lanczos (error)
+UYARI: cozunurluk dusuk; musteriden daha buyuk/net dosya isteyin
