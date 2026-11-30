@@ -14,6 +14,12 @@ Kullanim: python3 tisort/araclar/foto_duzelt.py [SIPARIS ...]   (bos = baski.png
 import glob, io, json, os, sys
 from PIL import Image, ImageCms, ImageOps
 
+try:  # iPhone HEIC fotograflari
+    from pillow_heif import register_heif_opener
+    register_heif_opener()
+except ImportError:
+    pass
+
 T = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 SIP = os.path.join(T, "siparisler")
 MODEL = os.path.join(T, "araclar", "modeller", "FSRCNN_x4.pb")
@@ -54,7 +60,7 @@ def upscale(img, factor):
             a = img.getchannel("A").resize((up.shape[1], up.shape[0]), Image.LANCZOS)
             out = Image.fromarray(up.copy()).convert("RGBA")
             out.putalpha(a)
-            img, how = out, "yapay zeka (FSRCNN x4)"
+            img, how = out, "yapay zeka (FSRCNN x4) + Lanczos"
         else:
             how = "Lanczos (model yok)"
     except Exception as e:
@@ -88,7 +94,6 @@ def process(sdir):
     s = min(target_w / img.width, (H * 0.9) / img.height)
     eff_dpi = DPI / s if s > 0 else DPI
     img, how = upscale(img, s)
-    img = img.resize((max(1, int(img.width * s / (img.width / max(1, img.width)) if False else img.width)), img.height))
     s2 = min(target_w / img.width, (H * 0.9) / img.height)
     img = img.resize((max(1, int(img.width * s2)), max(1, int(img.height * s2))), Image.LANCZOS)
     canvas = Image.new("RGBA", (W, H), (0, 0, 0, 0))
