@@ -1,0 +1,14 @@
+{
+  "_aciklama": "Her urun icin: tasarim (yer tutuculu PNG), ornek (dolu ornek PNG), gorseller sirasi. mockup:<ad> | {tip, ornek, rozet} | nasil | renk | beden",
+  "H2-TS-TEST": {
+    "tasarim": "test-yer-tutucu.png",
+    "ornek": "test-ornek.png",
+    "ornek_metin": "Emma / 30 / 2026",
+    "model": "ORNEK - tedarikci bilgisi bekleniyor",
+    "gorseller": [
+      {"tip": "mockup:test-flatlay", "rozet": true},
+      {"tip": "mockup:test-flatlay", "ornek": true},
+      "nasil", "renk", "beden"
+    ]
+  }
+}

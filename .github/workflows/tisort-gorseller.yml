@@ -1,0 +1,43 @@
+name: Tisort ilan gorselleri
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tisort/**"
+  workflow_dispatch:
+    inputs:
+      sku:
+        description: "Sadece bu SKU'lar (bosluklu liste, bos = hepsi)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tisort-gorseller
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Bagimliliklar
+        run: |
+          pip install pillow numpy
+          which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Gorselleri uret
+        run: python3 tisort/araclar/uret.py ${{ github.event.inputs.sku }}
+      - name: Sonuclari repoya yukle
+        run: |
+          git config user.name "gorsel-bot"
+          git config user.email "gorsel-bot@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "Tisort ilan gorselleri guncellendi"
+          git push
