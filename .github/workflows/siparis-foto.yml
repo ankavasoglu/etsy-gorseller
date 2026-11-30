@@ -25,7 +25,7 @@ jobs:
           python-version: "3.11"
       - name: Kurulum
         run: |
-          pip install -q pillow pillow-heif numpy opencv-contrib-python-headless "rembg[cpu]"
+          pip install -q pillow pillow-heif numpy "opencv-contrib-python-headless<5" "rembg[cpu]"
           mkdir -p tisort/araclar/modeller
           curl -sSL -o tisort/araclar/modeller/FSRCNN_x4.pb https://raw.githubusercontent.com/Saafke/FSRCNN_Tensorflow/master/models/FSRCNN_x4.pb
       - name: Hazirla

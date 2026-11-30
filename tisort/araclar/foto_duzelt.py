@@ -51,7 +51,7 @@ def upscale(img, factor):
         return img, "buyutme gerekmedi"
     try:
         import cv2, numpy as np
-        if os.path.exists(MODEL):
+        if os.path.exists(MODEL) and factor >= 1.5 and max(img.size) * 4 <= 12000:
             sr = cv2.dnn_superres.DnnSuperResImpl_create()
             sr.readModel(MODEL)
             sr.setModel("fsrcnn", 4)
@@ -62,7 +62,7 @@ def upscale(img, factor):
             out.putalpha(a)
             img, how = out, "yapay zeka (FSRCNN x4) + Lanczos"
         else:
-            how = "Lanczos (model yok)"
+            how = "Lanczos (model yok veya gerek yok)"
     except Exception as e:
         how = f"Lanczos ({type(e).__name__})"
     return img, how
