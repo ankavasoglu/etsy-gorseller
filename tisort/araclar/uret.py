@@ -205,11 +205,16 @@ def load_json(p):
     return json.load(open(os.path.join(T, p), encoding="utf-8"))
 
 
-def build(sku, cfg, mocks):
+def build(sku, cfg, mocks, kapak=None):
     out_dir = os.path.join(KOK, sku)
     os.makedirs(out_dir, exist_ok=True)
-    tas = normalize_design(os.path.join(T, "tasarimlar", cfg["tasarim"]))
-    ornek = normalize_design(os.path.join(T, "tasarimlar", cfg["ornek"])) if cfg.get("ornek") else tas
+    nd = lambda k: normalize_design(os.path.join(T, "tasarimlar", cfg[k])) if cfg.get(k) else None
+    tas = nd("tasarim")
+    ornek = nd("ornek") or tas
+    # koyu tisortler icin acik renkli tasarim (varsa)
+    tas_k = nd("tasarim_koyu") or tas
+    ornek_k = nd("ornek_koyu") or tas_k
+    pick = lambda mk, use_ornek: (ornek_k if use_ornek else tas_k) if mk.get("koyu") else (ornek if use_ornek else tas)
     files, n = [], 0
 
     def save(img):
@@ -223,27 +228,32 @@ def build(sku, cfg, mocks):
     placed = {}
     for item in cfg["gorseller"]:
         kind = item if isinstance(item, str) else item["tip"]
+        if kind == "kapak":
+            if not kapak:
+                print(sku, "UYARI: bos kapak mockup'i kalmadi, atlandi")
+                continue
+            item = {"tip": "mockup:" + kapak, **({} if isinstance(item, str) else {k: v for k, v in item.items() if k != "tip"})}
+            kind = item["tip"]
         if kind.startswith("mockup:"):
             name = kind.split(":", 1)[1]
             use_ornek = isinstance(item, dict) and item.get("ornek")
             mk = mocks[name]
             img = Image.open(os.path.join(T, "mockuplar", mk["dosya"]))
             for quad in mk["alanlar"]:  # bir fotografta birden fazla tisort olabilir
-                img = place(img, ornek if use_ornek else tas, [tuple(p) for p in quad])
+                img = place(img, pick(mk, use_ornek), [tuple(p) for p in quad])
             img = square(img)
             if isinstance(item, dict) and item.get("rozet"):
                 img = badge(img)
             placed[(name, bool(use_ornek))] = img
             save(img)
         elif kind == "nasil":
-            first = next(iter(cfg["gorseller"]))
-            nm = (first if isinstance(first, str) else first["tip"]).split(":", 1)[1]
+            nm = cfg.get("nasil_mockup") or next(n for n, m in mocks.items() if m.get("tur") == "ic")
             mk = mocks[nm]
             base = Image.open(os.path.join(T, "mockuplar", mk["dosya"]))
             b, a = base.copy(), base.copy()
             for q in mk["alanlar"]:
-                b = place(b, tas, [tuple(p) for p in q])
-                a = place(a, ornek, [tuple(p) for p in q])
+                b = place(b, pick(mk, False), [tuple(p) for p in q])
+                a = place(a, pick(mk, True), [tuple(p) for p in q])
             save(how_to(sku, cfg, b, a))
         elif kind == "renk":
             save(color_chart(os.path.join(T, "tablolar", cfg.get("renk_tablosu", "renkler.csv"))))
@@ -261,10 +271,18 @@ def build(sku, cfg, mocks):
 def main(args):
     urunler = load_json("urunler.json")
     mocks = load_json("mockuplar.json")
-    for sku, cfg in urunler.items():
-        if sku.startswith("_") or (args and sku not in args):
+    # kapaklar: her urune farkli bir kapak mockup'i (elle verilen once ayrilir)
+    havuz = sorted(n for n, m in mocks.items() if m.get("tur") == "kapak")
+    skus = [k for k in urunler if not k.startswith("_")]
+    kapak = {k: urunler[k]["kapak"] for k in skus if urunler[k].get("kapak")}
+    bos = [n for n in havuz if n not in kapak.values()]
+    for k in skus:
+        if k not in kapak and bos:
+            kapak[k] = bos.pop(0)
+    for sku in skus:
+        if args and sku not in args:
             continue
-        build(sku, cfg, mocks)
+        build(sku, urunler[sku], mocks, kapak.get(sku))
 
 
 if __name__ == "__main__":

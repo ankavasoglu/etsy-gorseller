@@ -21,3 +21,9 @@ Etsy taslağı bu dosyaları raw.githubusercontent.com adresinden çeker (H1-20 
     python3 tisort/araclar/uret.py H2-TS01-BDAY
 
 `H2-TS-TEST` deneme ürünüdür; gerçek mockup ve tasarımlar gelince silinecek.
+
+## Kapak kuralı
+`mockuplar.json`'da `"tur": "kapak"` olan fotoğraflar kapak havuzudur. Her ürüne havuzdan
+farklı bir kapak otomatik atanır (vitrinde iki ilan aynı görünmez). Elle seçmek için ürüne
+`"kapak": "k03"` yazılır. `"tur": "ic"` fotoğraflar iç görsellerdir, ilanlar arasında tekrar edebilir.
+Koyu tişörtler (`"koyu": true`) için ürünün `tasarim_koyu` dosyası (açık renkli yazı) kullanılır.

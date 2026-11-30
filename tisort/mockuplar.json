@@ -1,4 +1,52 @@
 {
-  "test-flatlay": {"dosya": "test-flatlay.jpg", "renk": "white",
-    "alanlar": [[[650, 520], [1350, 520], [1350, 1360], [650, 1360]]]}
+  "test-flatlay": {
+    "dosya": "test-flatlay.jpg",
+    "renk": "white",
+    "alanlar": [
+      [
+        [
+          650,
+          520
+        ],
+        [
+          1350,
+          520
+        ],
+        [
+          1350,
+          1360
+        ],
+        [
+          650,
+          1360
+        ]
+      ]
+    ],
+    "tur": "kapak"
+  },
+  "test-ic": {
+    "dosya": "test-flatlay.jpg",
+    "renk": "white",
+    "alanlar": [
+      [
+        [
+          650,
+          520
+        ],
+        [
+          1350,
+          520
+        ],
+        [
+          1350,
+          1360
+        ],
+        [
+          650,
+          1360
+        ]
+      ]
+    ],
+    "tur": "ic"
+  }
 }

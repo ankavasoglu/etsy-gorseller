@@ -1,14 +1,22 @@
 {
-  "_aciklama": "Her urun icin: tasarim (yer tutuculu PNG), ornek (dolu ornek PNG), gorseller sirasi. mockup:<ad> | {tip, ornek, rozet} | nasil | renk | beden",
+  "_aciklama": "Her urun: tasarim/ornek (acik tisort icin), tasarim_koyu/ornek_koyu (koyu tisort icin, istege bagli). gorseller: 'kapak' (her urune farkli kapak mockup'i otomatik atanir; elle secmek icin \"kapak\": \"k03\") | {tip: mockup:<ad>, ornek: true, rozet: true} | nasil | renk | beden. mockuplar.json: tur = kapak | ic, koyu: true koyu tisortler.",
   "H2-TS-TEST": {
     "tasarim": "test-yer-tutucu.png",
     "ornek": "test-ornek.png",
     "ornek_metin": "Emma / 30 / 2026",
     "model": "ORNEK - tedarikci bilgisi bekleniyor",
     "gorseller": [
-      {"tip": "mockup:test-flatlay", "rozet": true},
-      {"tip": "mockup:test-flatlay", "ornek": true},
-      "nasil", "renk", "beden"
+      {
+        "tip": "kapak",
+        "rozet": true
+      },
+      {
+        "tip": "mockup:test-ic",
+        "ornek": true
+      },
+      "nasil",
+      "renk",
+      "beden"
     ]
   }
 }
