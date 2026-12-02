@@ -41,5 +41,17 @@
   "foto": "x07.jpg",
   "dogal": "#1f2a44",
   "mockup_uuid": "c186d52c-6aa9-4a97-b094-70906323381a"
+ },
+ "x08": {
+  "ad": "Onluk, duz serim",
+  "foto": "x08.jpg",
+  "dogal": "#c8102e",
+  "mockup_uuid": "bfab8d78-c7b2-4cf9-aba7-1d5b8a351201"
+ },
+ "x09": {
+  "ad": "Onluk, erkek mutfakta",
+  "foto": "x09.jpg",
+  "dogal": "#d9c3a0",
+  "mockup_uuid": "408928fa-4d74-4f0a-892b-716b95f7e5d4"
  }
 }
