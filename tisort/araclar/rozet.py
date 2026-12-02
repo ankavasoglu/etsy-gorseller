@@ -25,7 +25,7 @@ def rozet(cap):
             d.text((x, y), c, font=f, fill=KREM)
             x += d.textlength(c, font=f) + aralik
     yaz("PERSONALIZED", 0.098, D * 0.40, D * 0.004)
-    yaz("ADD YOUR TEXT", 0.058, D * 0.545, D * 0.008)
+    yaz(os.environ.get("ROZET_ALT","ADD YOUR TEXT"), 0.058, D * 0.545, D * 0.008)
     d.line((D * 0.3, D * 0.345, D * 0.7, D * 0.345), fill=KREM, width=max(2, int(D * 0.008)))
     return r.resize((cap, cap), Image.LANCZOS).rotate(10, resample=Image.BICUBIC, expand=True)
 
