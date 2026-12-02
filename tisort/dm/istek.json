@@ -1,0 +1,369 @@
+{
+ "gorseller": [
+  {
+   "cikti": "H2-PH01/1",
+   "sablon": "x01",
+   "tasarim": "ph01-koyu.png"
+  },
+  {
+   "cikti": "H2-PH01/2",
+   "sablon": "x02",
+   "tasarim": "ph01-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH01/3",
+   "sablon": "x03",
+   "tasarim": "ph01-koyu.png"
+  },
+  {
+   "cikti": "H2-PH01/4",
+   "sablon": "x04",
+   "tasarim": "ph01-acik.png"
+  },
+  {
+   "cikti": "H2-PH01/5",
+   "sablon": "x05",
+   "tasarim": "ph01-acik.png"
+  },
+  {
+   "cikti": "H2-PH01/6",
+   "sablon": "x06",
+   "tasarim": "ph01-koyu.png"
+  },
+  {
+   "cikti": "H2-PH01/7",
+   "sablon": "x01",
+   "tasarim": "ph01-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH02/1",
+   "sablon": "x02",
+   "tasarim": "ph02-acik.png",
+   "renk": "#141414"
+  },
+  {
+   "cikti": "H2-PH02/2",
+   "sablon": "x01",
+   "tasarim": "ph02-koyu.png"
+  },
+  {
+   "cikti": "H2-PH02/3",
+   "sablon": "x03",
+   "tasarim": "ph02-koyu.png"
+  },
+  {
+   "cikti": "H2-PH02/4",
+   "sablon": "x04",
+   "tasarim": "ph02-acik.png"
+  },
+  {
+   "cikti": "H2-PH02/5",
+   "sablon": "x05",
+   "tasarim": "ph02-acik.png"
+  },
+  {
+   "cikti": "H2-PH02/6",
+   "sablon": "x06",
+   "tasarim": "ph02-koyu.png"
+  },
+  {
+   "cikti": "H2-PH02/7",
+   "sablon": "x01",
+   "tasarim": "ph02-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH03/1",
+   "sablon": "x03",
+   "tasarim": "ph03-koyu.png"
+  },
+  {
+   "cikti": "H2-PH03/2",
+   "sablon": "x01",
+   "tasarim": "ph03-koyu.png"
+  },
+  {
+   "cikti": "H2-PH03/3",
+   "sablon": "x02",
+   "tasarim": "ph03-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH03/4",
+   "sablon": "x04",
+   "tasarim": "ph03-acik.png"
+  },
+  {
+   "cikti": "H2-PH03/5",
+   "sablon": "x05",
+   "tasarim": "ph03-acik.png"
+  },
+  {
+   "cikti": "H2-PH03/6",
+   "sablon": "x06",
+   "tasarim": "ph03-koyu.png"
+  },
+  {
+   "cikti": "H2-PH03/7",
+   "sablon": "x01",
+   "tasarim": "ph03-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH04/1",
+   "sablon": "x04",
+   "tasarim": "ph04-acik.png"
+  },
+  {
+   "cikti": "H2-PH04/2",
+   "sablon": "x01",
+   "tasarim": "ph04-koyu.png"
+  },
+  {
+   "cikti": "H2-PH04/3",
+   "sablon": "x02",
+   "tasarim": "ph04-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH04/4",
+   "sablon": "x03",
+   "tasarim": "ph04-koyu.png"
+  },
+  {
+   "cikti": "H2-PH04/5",
+   "sablon": "x05",
+   "tasarim": "ph04-acik.png"
+  },
+  {
+   "cikti": "H2-PH04/6",
+   "sablon": "x06",
+   "tasarim": "ph04-koyu.png"
+  },
+  {
+   "cikti": "H2-PH04/7",
+   "sablon": "x01",
+   "tasarim": "ph04-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH05/1",
+   "sablon": "x02",
+   "tasarim": "ph05-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH05/2",
+   "sablon": "x01",
+   "tasarim": "ph05-koyu.png"
+  },
+  {
+   "cikti": "H2-PH05/3",
+   "sablon": "x03",
+   "tasarim": "ph05-koyu.png"
+  },
+  {
+   "cikti": "H2-PH05/4",
+   "sablon": "x04",
+   "tasarim": "ph05-acik.png"
+  },
+  {
+   "cikti": "H2-PH05/5",
+   "sablon": "x05",
+   "tasarim": "ph05-acik.png"
+  },
+  {
+   "cikti": "H2-PH05/6",
+   "sablon": "x06",
+   "tasarim": "ph05-koyu.png"
+  },
+  {
+   "cikti": "H2-PH05/7",
+   "sablon": "x01",
+   "tasarim": "ph05-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH06/1",
+   "sablon": "x05",
+   "tasarim": "ph06-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH06/2",
+   "sablon": "x01",
+   "tasarim": "ph06-koyu.png"
+  },
+  {
+   "cikti": "H2-PH06/3",
+   "sablon": "x02",
+   "tasarim": "ph06-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH06/4",
+   "sablon": "x03",
+   "tasarim": "ph06-koyu.png"
+  },
+  {
+   "cikti": "H2-PH06/5",
+   "sablon": "x04",
+   "tasarim": "ph06-acik.png"
+  },
+  {
+   "cikti": "H2-PH06/6",
+   "sablon": "x06",
+   "tasarim": "ph06-koyu.png"
+  },
+  {
+   "cikti": "H2-PH06/7",
+   "sablon": "x01",
+   "tasarim": "ph06-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH07/1",
+   "sablon": "x01",
+   "tasarim": "ph07-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH07/2",
+   "sablon": "x01",
+   "tasarim": "ph07-koyu.png"
+  },
+  {
+   "cikti": "H2-PH07/3",
+   "sablon": "x02",
+   "tasarim": "ph07-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH07/4",
+   "sablon": "x03",
+   "tasarim": "ph07-koyu.png"
+  },
+  {
+   "cikti": "H2-PH07/5",
+   "sablon": "x04",
+   "tasarim": "ph07-acik.png"
+  },
+  {
+   "cikti": "H2-PH07/6",
+   "sablon": "x05",
+   "tasarim": "ph07-acik.png"
+  },
+  {
+   "cikti": "H2-PH07/7",
+   "sablon": "x06",
+   "tasarim": "ph07-koyu.png"
+  },
+  {
+   "cikti": "H2-PH08/1",
+   "sablon": "x02",
+   "tasarim": "ph08-koyu.png"
+  },
+  {
+   "cikti": "H2-PH08/2",
+   "sablon": "x01",
+   "tasarim": "ph08-koyu.png"
+  },
+  {
+   "cikti": "H2-PH08/3",
+   "sablon": "x03",
+   "tasarim": "ph08-koyu.png"
+  },
+  {
+   "cikti": "H2-PH08/4",
+   "sablon": "x04",
+   "tasarim": "ph08-acik.png"
+  },
+  {
+   "cikti": "H2-PH08/5",
+   "sablon": "x05",
+   "tasarim": "ph08-acik.png"
+  },
+  {
+   "cikti": "H2-PH08/6",
+   "sablon": "x06",
+   "tasarim": "ph08-koyu.png"
+  },
+  {
+   "cikti": "H2-PH08/7",
+   "sablon": "x01",
+   "tasarim": "ph08-acik.png",
+   "renk": "#211e16"
+  },
+  {
+   "cikti": "H2-PH09/1",
+   "sablon": "x01",
+   "tasarim": "ph09-koyu.png",
+   "renk": "#d9c9a3"
+  },
+  {
+   "cikti": "H2-PH09/2",
+   "sablon": "x01",
+   "tasarim": "ph09-koyu.png"
+  },
+  {
+   "cikti": "H2-PH09/3",
+   "sablon": "x02",
+   "tasarim": "ph09-acik.png",
+   "renk": "#1f2a44"
+  },
+  {
+   "cikti": "H2-PH09/4",
+   "sablon": "x03",
+   "tasarim": "ph09-koyu.png"
+  },
+  {
+   "cikti": "H2-PH09/5",
+   "sablon": "x04",
+   "tasarim": "ph09-acik.png"
+  },
+  {
+   "cikti": "H2-PH09/6",
+   "sablon": "x05",
+   "tasarim": "ph09-acik.png"
+  },
+  {
+   "cikti": "H2-PH09/7",
+   "sablon": "x06",
+   "tasarim": "ph09-koyu.png"
+  },
+  {
+   "cikti": "H2-PH10/1",
+   "sablon": "x07",
+   "tasarim": "ph10-acik.png"
+  },
+  {
+   "cikti": "H2-PH10/2",
+   "sablon": "x08",
+   "tasarim": "ph10-acik.png"
+  },
+  {
+   "cikti": "H2-PH10/3",
+   "sablon": "x09",
+   "tasarim": "ph10-koyu.png"
+  },
+  {
+   "cikti": "H2-PH10/4",
+   "sablon": "x10",
+   "tasarim": "ph10-acik.png"
+  },
+  {
+   "cikti": "H2-PH10/5",
+   "sablon": "x08",
+   "tasarim": "ph10-acik.png",
+   "renk": "#141414"
+  },
+  {
+   "cikti": "H2-PH10/6",
+   "sablon": "x07",
+   "tasarim": "ph10-acik.png",
+   "renk": "#1f4fbf"
+  }
+ ]
+}
