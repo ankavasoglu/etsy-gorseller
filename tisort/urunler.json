@@ -1,9 +1,149 @@
 {
-  "_aciklama": "Her urun: tasarim/ornek (acik tisort), tasarim_koyu/ornek_koyu (koyu tisort, istege bagli), ornek_metin, model. gorseller yazilmazsa varsayilan sira: kapak (tisort/sweatshirt donusumlu, her urune farkli) > urun:tshirt > urun:sweatshirt > urun:hoodie > grup:aile > grup:etkinlik > nasil > renk > beden. mockuplar.json alanlari: dosya, alanlar (baski koseleri), tur = kapak|ic, urun = tshirt|sweatshirt|hoodie, grup = aile|etkinlik, koyu: true.",
-  "H2-TS-TEST": {
-    "tasarim": "test-yer-tutucu.png",
-    "ornek": "test-ornek.png",
-    "ornek_metin": "Emma / 30 / 2026",
-    "model": "ORNEK - tedarikci bilgisi bekleniyor"
-  }
+ "_aciklama": "Her urun: tasarim/ornek (acik tisort), tasarim_koyu/ornek_koyu (koyu tisort, istege bagli), ornek_metin, model. gorseller yazilmazsa varsayilan sira: kapak (tisort/sweatshirt donusumlu, her urune farkli) > urun:tshirt > urun:sweatshirt > urun:hoodie > grup:aile > grup:etkinlik > nasil > renk > beden. mockuplar.json alanlari: dosya, alanlar (baski koseleri), tur = kapak|ic, urun = tshirt|sweatshirt|hoodie, grup = aile|etkinlik, koyu: true.",
+ "H2-TS-TEST": {
+  "tasarim": "test-yer-tutucu.png",
+  "ornek": "test-ornek.png",
+  "ornek_metin": "Emma / 30 / 2026",
+  "model": "ORNEK - tedarikci bilgisi bekleniyor"
+ },
+ "H2-XM01": {
+  "tasarim": "xm01-most-likely-to.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k06",
+    "rozet": true
+   },
+   "mockup:i01",
+   "mockup:i04",
+   "mockup:i08",
+   "mockup:i10"
+  ]
+ },
+ "H2-XM02": {
+  "tasarim": "xm02-santas-favorite.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k07",
+    "rozet": true
+   },
+   "mockup:i02",
+   "mockup:i04",
+   "mockup:i09",
+   "mockup:i11"
+  ]
+ },
+ "H2-XM03": {
+  "tasarim": "xm03-dear-santa.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k08",
+    "rozet": true
+   },
+   "mockup:i01",
+   "mockup:i04",
+   "mockup:i08",
+   "mockup:i10"
+  ]
+ },
+ "H2-XM04": {
+  "tasarim": "xm04-grandmas-elves.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k09",
+    "rozet": true
+   },
+   "mockup:i02",
+   "mockup:i04",
+   "mockup:i09",
+   "mockup:i11"
+  ]
+ },
+ "H2-XM05": {
+  "tasarim": "xm05-cookie-baking-crew.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k10",
+    "rozet": true
+   },
+   "mockup:i01",
+   "mockup:i04",
+   "mockup:i08",
+   "mockup:i10"
+  ]
+ },
+ "H2-XM06": {
+  "tasarim": "xm06-pajama-crew.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k06",
+    "rozet": true
+   },
+   "mockup:i02",
+   "mockup:i04",
+   "mockup:i09",
+   "mockup:i11"
+  ]
+ },
+ "H2-XM07": {
+  "tasarim": "xm07-nice-list-certified.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k07",
+    "rozet": true
+   },
+   "mockup:i01",
+   "mockup:i04",
+   "mockup:i08",
+   "mockup:i10"
+  ]
+ },
+ "H2-XM08": {
+  "tasarim": "xm08-merry-christmas-family.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k08",
+    "rozet": true
+   },
+   "mockup:i02",
+   "mockup:i04",
+   "mockup:i09",
+   "mockup:i11"
+  ]
+ },
+ "H2-XM09": {
+  "tasarim": "xm09-cousin-crew-christmas.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k09",
+    "rozet": true
+   },
+   "mockup:i01",
+   "mockup:i04",
+   "mockup:i08",
+   "mockup:i10"
+  ]
+ },
+ "H2-XM10": {
+  "tasarim": "xm10-office-holiday-party.png",
+  "model": "Inkteo",
+  "gorseller": [
+   {
+    "tip": "mockup:k10",
+    "rozet": true
+   },
+   "mockup:i02",
+   "mockup:i04",
+   "mockup:i09",
+   "mockup:i11"
+  ]
+ }
 }

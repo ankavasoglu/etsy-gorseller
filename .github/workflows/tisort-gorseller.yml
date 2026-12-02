@@ -32,6 +32,15 @@ jobs:
         run: |
           pip install pillow numpy
           which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Tasarimlari indir (tasarimlar/indir.txt: "dosya url" satirlari)
+        run: |
+          f=tisort/tasarimlar/indir.txt
+          if [ -f "$f" ]; then
+            while read -r n u; do
+              [ -n "$n" ] && curl -fsSL -o "tisort/tasarimlar/$n" "$u" && echo "indirildi: $n"
+            done < "$f"
+            rm -f "$f"
+          fi
       - name: Gorselleri uret
         run: python3 tisort/araclar/uret.py ${{ github.event.inputs.sku }}
       - name: Sonuclari repoya yukle
