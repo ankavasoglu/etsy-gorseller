@@ -274,7 +274,7 @@ def build(sku, cfg, mocks, kapak=None, idx=0):
             mk = mocks[name]
             img, alanlar = load_mock(mk)
             for quad in alanlar:  # bir fotografta birden fazla tisort olabilir
-                img = place(img, pick(mk, use_ornek), quad)
+                img = place(img, pick(mk, use_ornek), quad, warp_px=6 if (quad[1][0] - quad[0][0]) > 500 else 0)
             img = square(img)
             if isinstance(item, dict) and item.get("rozet"):
                 img = badge(img)
