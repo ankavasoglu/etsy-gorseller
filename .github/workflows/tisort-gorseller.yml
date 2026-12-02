@@ -6,6 +6,9 @@ on:
     paths:
       - "tisort/**"
       - "!tisort/siparisler/**"
+      - "!tisort/dm/**"
+      - "!tisort/mockuplar/x*.jpg"
+      - "!tisort/araclar/dm_render.py"
   workflow_dispatch:
     inputs:
       sku:

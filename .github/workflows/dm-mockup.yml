@@ -1,0 +1,38 @@
+name: Dynamic Mockups gorselleri
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "tisort/dm/istek.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dm-mockup
+  cancel-in-progress: false
+
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pillow
+      - name: Mockuplari uret
+        env:
+          DYNAMIC_MOCKUPS_API_KEY: ${{ secrets.DYNAMIC_MOCKUPS_API_KEY }}
+        run: python3 tisort/araclar/dm_render.py
+      - name: Sonuclari repoya yukle
+        if: always()
+        run: |
+          git config user.name "gorsel-bot"
+          git config user.email "gorsel-bot@users.noreply.github.com"
+          git add -A tisort/dm
+          if git diff --cached --quiet; then echo "Degisiklik yok"; exit 0; fi
+          git commit -m "DM gorselleri"
+          for i in 1 2 3; do git pull --rebase -q origin main && git push && break; sleep 5; done
