@@ -67,6 +67,13 @@ def main():
         kod, cevap = api("GET", "/mockup/" + s["mockup_uuid"])
         (DM / "bilgi" / (ad + ".json")).write_text(json.dumps(cevap, indent=1, ensure_ascii=False))
         print("sablon", ad, kod)
+        # kimlikleri sablondan oku: baski alani = "Print Area ...", renk = tum urun (product_all_over)
+        for so in (cevap.get("data") or {}).get("smart_objects", []):
+            if so.get("kind") == "product_all_over":
+                s["renk_so"] = so["uuid"]
+            elif "tasarim_so_bulundu" not in s:
+                s["tasarim_so"] = so["uuid"]
+                s["tasarim_so_bulundu"] = True
 
     # 2) tasarimlari hazirla ve repoya gonder (API herkese acik URL istiyor)
     for k in istek["gorseller"]:
