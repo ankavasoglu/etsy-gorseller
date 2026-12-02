@@ -32,7 +32,7 @@ jobs:
         run: |
           pip install pillow numpy
           which ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
-      - name: Tasarimlari indir (tasarimlar/indir.txt: "dosya url" satirlari)
+      - name: Tasarimlari indir
         run: |
           f=tisort/tasarimlar/indir.txt
           if [ -f "$f" ]; then
