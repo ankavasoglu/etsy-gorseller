@@ -1,3 +1,7 @@
-OK   test/x01-beyaz
-OK   test/x01-lacivert-krem
-OK   test/x01-kirmizi-krem
+OK   H2-XM04/1
+OK   H2-XM04/2
+OK   H2-XM04/3
+OK   H2-XM04/4
+OK   H2-XM04/5
+OK   H2-XM04/6
+OK   H2-XM04/7
