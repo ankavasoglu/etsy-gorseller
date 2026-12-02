@@ -31,3 +31,6 @@ Koyu tişörtler (`"koyu": true`) için ürünün `tasarim_koyu` dosyası (açı
 ## Sabit sıra (urunler.json'da "gorseller" yazılmazsa)
 kapak (tişört/sweatshirt dönüşümlü) → urun:tshirt → urun:sweatshirt → urun:hoodie → grup:aile → grup:etkinlik → nasil → renk → beden.
 İç mockup'lar `mockuplar.json`'da `"urun"` ya da `"grup"` etiketiyle seçilir, birden fazla varsa ürünler arasında dönüşümlü kullanılır.
+
+## Yerleşim standardı
+Tek tişörtlü mockuplarda baskı alanı `mockuplar.json` içindeki `olcu` değerlerinden hesaplanır (yaka merkezi x, yaka altı y, gövde genişliği): tasarım genişliği = gövde genişliğinin %50'si, tasarımın üstü = yaka altı + gövde genişliğinin %10'u, yaka merkezine ortalı. Yeni mockup eklerken önce bu üç ölçüyü yaz, `alanlar`ı aynı formülle üret.

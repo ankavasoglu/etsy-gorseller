@@ -35,7 +35,7 @@ def normalize_design(path):
     if bbox:
         d = d.crop(bbox)
     W, H = 4500, 5400
-    s = min(W * 0.92 / d.width, H * 0.80 / d.height)
+    s = min(W * 0.92 / d.width, H * 0.90 / d.height)
     d = d.resize((max(1, int(d.width * s)), max(1, int(d.height * s))), Image.LANCZOS)
     c = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     c.alpha_composite(d, ((W - d.width) // 2, int(H * 0.04)))
