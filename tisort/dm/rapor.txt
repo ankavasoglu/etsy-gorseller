@@ -1,0 +1,3 @@
+HATA test/x01-beyaz 400 {"hata": "{\"success\":false,\"message\":\"Print area with UUID 0b4d04bf-233c-4cd8-995b-c1626f908a9d not found in template configuration.\",\"error_code\":null}"}
+HATA test/x01-lacivert-krem 400 {"hata": "{\"success\":false,\"message\":\"Print area with UUID 0b4d04bf-233c-4cd8-995b-c1626f908a9d not found in template configuration.\",\"error_code\":null}"}
+HATA test/x01-kirmizi-krem 400 {"hata": "{\"success\":false,\"message\":\"Print area with UUID 0b4d04bf-233c-4cd8-995b-c1626f908a9d not found in template configuration.\",\"error_code\":null}"}
