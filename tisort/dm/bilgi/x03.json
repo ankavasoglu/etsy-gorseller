@@ -1,0 +1,43 @@
+{
+ "data": {
+  "type": "mockanything",
+  "uuid": "388df52d-f973-4675-b583-3752fb8790bd",
+  "name": "MockAnything Template",
+  "thumbnail": "https://dm-prod-mockanything-ai-bl.s3.eu-central-1.amazonaws.com/input_images/388df52d-f973-4675-b583-3752fb8790bd.jpg",
+  "smart_objects": [
+   {
+    "uuid": "b0607adb-f017-41c8-b68c-637ce54ae96d",
+    "name": "Print Area 1",
+    "size": {
+     "width": 789,
+     "height": 965
+    },
+    "position": {
+     "top": 305,
+     "left": 223
+    },
+    "print_area_presets": []
+   },
+   {
+    "uuid": "fd727403-7f6b-441c-bea6-139b19a1564b",
+    "name": "All-over",
+    "size": {
+     "width": 1254,
+     "height": 1254
+    },
+    "position": {
+     "top": 0,
+     "left": 0
+    },
+    "print_area_presets": [],
+    "kind": "product_all_over"
+   }
+  ],
+  "text_layers": [],
+  "collections": [],
+  "thumbnails": [],
+  "products": []
+ },
+ "success": true,
+ "message": ""
+}
