@@ -72,7 +72,7 @@ def pin(sku, tur, ust, alt, ad):
 
 
 satirlar = []
-baslangic = datetime.datetime(2026, 12, 3)
+baslangic = datetime.datetime(2026, 12, 2)
 saatler = ["15:00:00", "01:00:00"]  # UTC: ABD orta saatiyle 09:00 ve 19:00 (ertesi gün UTC)
 sira = []
 for u in veri["urunler"]:
@@ -80,8 +80,8 @@ for u in veri["urunler"]:
         ad = f'{u["sku"].lower()}-{"a" if i == 0 else "b"}.jpg'
         pin(u["sku"], "tek" if i == 0 else "kolaj", p["ust"], p["alt"], ad)
         sira.append((i, u, p, ad))
-# önce her ilanın A pini, sonra B pinleri: ilk hafta tüm ilanlar bir kez görünür
-sira.sort(key=lambda x: x[0])
+# kullanıcı 2026-12-02: önce mutfak önlükleri (8 pin), sonra tişörtlerin A pinleri, sonra B pinleri
+sira.sort(key=lambda x: (not x[1]["sku"].startswith("H2-AP"), x[0]))
 for n, (i, u, p, ad) in enumerate(sira):
     gun = baslangic + datetime.timedelta(days=n // 2)
     if n % 2 == 1:
