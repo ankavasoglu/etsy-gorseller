@@ -1,0 +1,46 @@
+{
+ "gorseller": [
+  {
+   "cikti": "H2-XM04/1",
+   "sablon": "x01",
+   "tasarim": "xm04-grandmas-elves.png"
+  },
+  {
+   "cikti": "H2-XM04/2",
+   "sablon": "x03",
+   "tasarim": "xm04-grandmas-elves.png"
+  },
+  {
+   "cikti": "H2-XM04/3",
+   "sablon": "x02",
+   "tasarim": "xm04-grandmas-elves.png",
+   "renk": "#d50032",
+   "tek_renk": "#f5efe0"
+  },
+  {
+   "cikti": "H2-XM04/4",
+   "sablon": "x04",
+   "tasarim": "xm04-grandmas-elves.png",
+   "tek_renk": "#f5efe0"
+  },
+  {
+   "cikti": "H2-XM04/5",
+   "sablon": "x05",
+   "tasarim": "xm04-grandmas-elves.png",
+   "renk": "#ffffff"
+  },
+  {
+   "cikti": "H2-XM04/6",
+   "sablon": "x06",
+   "tasarim": "xm04-grandmas-elves.png",
+   "renk": "#ffffff"
+  },
+  {
+   "cikti": "H2-XM04/7",
+   "sablon": "x01",
+   "tasarim": "xm04-grandmas-elves.png",
+   "renk": "#1f2a44",
+   "tek_renk": "#f5efe0"
+  }
+ ]
+}

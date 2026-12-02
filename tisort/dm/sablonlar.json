@@ -1,8 +1,39 @@
 {
- "_aciklama": "Dynamic Mockups (MockAnything) sablonlari. foto = tisort/mockuplar altindaki kaynak fotograf.",
+ "_aciklama": "Dynamic Mockups (MockAnything) sablonlari. foto = tisort/mockuplar altindaki kaynak fotograf; dogal = fotograftaki urun rengi.",
  "x01": {
-  "ad": "Beyaz tisort, duz serim (kapak)",
+  "ad": "Tisort, duz serim",
   "foto": "x01.jpg",
+  "dogal": "#ffffff",
   "mockup_uuid": "355c182d-e704-455a-abf4-4c9cdbaa680f"
+ },
+ "x02": {
+  "ad": "Sweatshirt, erkek",
+  "foto": "x02.jpg",
+  "dogal": "#ffffff",
+  "mockup_uuid": "8fa745b9-cb4d-49cd-a40d-1b89158ba878"
+ },
+ "x03": {
+  "ad": "Tisort, kadin",
+  "foto": "x03.jpg",
+  "dogal": "#d9c9a3",
+  "mockup_uuid": "388df52d-f973-4675-b583-3752fb8790bd"
+ },
+ "x04": {
+  "ad": "Hoodie, askida",
+  "foto": "x04.jpg",
+  "dogal": "#183028",
+  "mockup_uuid": "4faa3a75-e781-48c6-81d7-59e3d28f7a21"
+ },
+ "x05": {
+  "ad": "Cocuk tisortu",
+  "foto": "x05.jpg",
+  "dogal": "#d50032",
+  "mockup_uuid": "3bca0e16-6987-4aba-96e7-14b0e41a330c"
+ },
+ "x06": {
+  "ad": "Bebek body, duz serim",
+  "foto": "x06.jpg",
+  "dogal": "#add8e6",
+  "mockup_uuid": "4d8d1220-fcf1-4505-ad22-313465aa5e90"
  }
 }
