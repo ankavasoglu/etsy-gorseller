@@ -1,5 +1,0 @@
-{"gorseller": [
- {"cikti": "test/x01-beyaz", "sablon": "x01", "tasarim": "xm01-most-likely-to.png"},
- {"cikti": "test/x01-lacivert-krem", "sablon": "x01", "tasarim": "xm01-most-likely-to.png", "renk": "#1f2a44", "tek_renk": "#f5efe0"},
- {"cikti": "test/x01-kirmizi-krem", "sablon": "x01", "tasarim": "xm04-grandmas-elves.png", "renk": "#d50032", "tek_renk": "#f5efe0"}
-]}
