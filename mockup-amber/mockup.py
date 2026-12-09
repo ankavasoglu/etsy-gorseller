@@ -146,7 +146,7 @@ def sahne(kod, renk):
     return kod + ":" + m["renk_poz"][renk] if "pozlar" in m else kod
 
 
-def kapak_sec(sku, tasarimlar, urun="tshirt"):
+def kapak_sec(sku, tasarimlar, urun="tshirt", kisi=None):
     """Kayitli atama varsa onu, yoksa en az kullanilan sahne + rengi secer.
     Son 2 ilanin sahnesi ve son 3 ilanin rengi tekrar edilmez."""
     at = json.load(open(ATAMA)) if os.path.exists(ATAMA) else {"sira": [], "ilan": {}}
@@ -162,6 +162,8 @@ def kapak_sec(sku, tasarimlar, urun="tshirt"):
         say_r[g[1]] = say_r.get(g[1], 0) + 1
     aday = []
     for kod in havuz("kapak", urun):
+        if kisi and MOCK[kod].get("kisi") != kisi:
+            continue
         for r in renkler(kod):
             if MOCK[kod].get("renk_poz", {}).get(r) == "kahve":
                 continue  # yandan durus, kapakta kullanilmaz
@@ -179,7 +181,7 @@ def kapak_sec(sku, tasarimlar, urun="tshirt"):
     n = len(at["sira"])
     sirali = sirali[n % len(sirali):] + sirali[:n % len(sirali)]
     for k2 in sirali:
-        if len(ic) == 4:
+        if len(ic) == 6:
             break
         rl = renkler(k2)
         rl = rl[(n * 3) % len(rl):] + rl[:(n * 3) % len(rl)]
@@ -194,9 +196,9 @@ def kapak_sec(sku, tasarimlar, urun="tshirt"):
     return kayit, at
 
 
-def ilan(sku, yollar, urun, cikti, kaydet=True):
+def ilan(sku, yollar, urun, cikti, kaydet=True, kisi=None):
     tas = [kirp(y) for y in yollar]
-    kayit, at = kapak_sec(sku, tas, urun)
+    kayit, at = kapak_sec(sku, tas, urun, kisi)
     for i, (kod, r) in enumerate([kayit["kapak"]] + kayit["ic"], 1):
         uret(kod, r, tas, os.path.join(cikti, sku, f"{i}.jpg"))
     if kaydet:
@@ -210,9 +212,10 @@ if __name__ == "__main__":
     a = sub.add_parser("ilan"); a.add_argument("sku"); a.add_argument("tasarim", nargs="+")
     a.add_argument("--urun", default="tshirt", choices=["tshirt", "sweatshirt", "cocuk", "hepsi"])
     a.add_argument("--cikti", default=os.path.join(BURASI, "cikti"))
+    a.add_argument("--kisi", choices=["kadin", "erkek", "cocuk"], help="kapaktaki model (or. Grandma tasarimi icin kadin)")
     b = sub.add_parser("tek"); b.add_argument("kod"); b.add_argument("renk"); b.add_argument("tasarim"); b.add_argument("cikti")
     x = ap.parse_args()
     if x.komut == "ilan":
-        print(sku := x.sku, json.dumps(ilan(sku, x.tasarim, x.urun, x.cikti)))
+        print(sku := x.sku, json.dumps(ilan(sku, x.tasarim, x.urun, x.cikti, kisi=x.kisi)))
     else:
         uret(x.kod, x.renk, [kirp(x.tasarim)], x.cikti)
