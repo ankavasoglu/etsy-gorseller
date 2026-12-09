@@ -1,0 +1,28 @@
+{
+ "_aciklama": "Satin alinan mockup paketi (Whole Shop Bundle). Bos fotograflar lisans geregi repoda DEGIL; MOCKUP_KUTUPHANE klasorunde <kod>/<renk>.jpg (2000x2000). Olculer karenin orani: cx = yaka merkezi, ust = tasarimin ustu, gen = tasarim genisligi, aci = derece.",
+ "satilan_renkler": ["white", "black", "navy", "sand", "natural", "sport-grey", "red", "royal", "forest-green", "light-pink", "maroon", "light-blue", "military-green", "charcoal"],
+ "mockuplar": {
+  "erkek54": {"ad": "Erkek, salon", "urun": "tshirt", "tur": "kapak", "kisi": "erkek", "poz": {"cx": 0.500, "ust": 0.225, "gen": 0.345}},
+  "kadin32": {"ad": "Kadin, bahce", "urun": "tshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.520, "ust": 0.295, "gen": 0.335}},
+  "erkek4": {"ad": "Erkek, 4 sahne", "urun": "tshirt", "tur": "kapak", "kisi": "erkek",
+   "pozlar": {
+    "duvar": {"cx": 0.515, "ust": 0.375, "gen": 0.275},
+    "tabela": {"cx": 0.512, "ust": 0.355, "gen": 0.295},
+    "loft": {"cx": 0.525, "ust": 0.375, "gen": 0.315},
+    "kahve": {"cx": 0.512, "ust": 0.365, "gen": 0.270}
+   },
+   "renk_poz": {"black": "duvar", "light-pink": "duvar", "maroon": "duvar", "red": "duvar", "white": "duvar",
+    "light-blue": "tabela", "natural": "tabela", "navy": "tabela", "royal": "tabela",
+    "charcoal": "loft", "sand": "loft", "sport-grey": "loft",
+    "forest-green": "kahve", "military-green": "kahve"}},
+  "kadin15": {"ad": "Kadin, studyo", "urun": "tshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.500, "ust": 0.405, "gen": 0.330}},
+  "cocuk": {"ad": "Cocuk, duz serim", "urun": "cocuk", "tur": "kapak", "kisi": "cocuk", "poz": {"cx": 0.540, "ust": 0.285, "gen": 0.420, "aci": 0}},
+  "sw16": {"ad": "Sweatshirt, kadin notr", "urun": "sweatshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.552, "ust": 0.275, "gen": 0.370}},
+  "sw10": {"ad": "Sweatshirt, kadin kahve", "urun": "sweatshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.508, "ust": 0.285, "gen": 0.370}},
+  "selfie": {"ad": "Kadin, ayna selfie", "urun": "tshirt", "tur": "ic", "kisi": "kadin", "poz": {"cx": 0.500, "ust": 0.270, "gen": 0.270, "aci": -4}},
+  "baba": {"ad": "Baba ve bebek", "urun": "tshirt", "tur": "ic", "kisi": "aile", "renkler": ["white"], "poz": {"cx": 0.400, "ust": 0.405, "gen": 0.310}},
+  "sw14": {"ad": "Sweatshirt, duz serim Halloween", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.548, "ust": 0.320, "gen": 0.400, "aci": 0}},
+  "sw15": {"ad": "Sweatshirt, Halloween", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.660, "ust": 0.230, "gen": 0.360}},
+  "sw17": {"ad": "Sweatshirt, Halloween kupa", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.520, "ust": 0.330, "gen": 0.350}}
+ }
+}
