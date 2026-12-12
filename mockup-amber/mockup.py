@@ -43,7 +43,12 @@ def poz(kod, renk):
 def kirp(path):
     d = Image.open(path).convert("RGBA")
     b = d.getchannel("A").getbbox()
-    return d.crop(b) if b else d
+    d = d.crop(b) if b else d
+    # Fotografli tasarimlarda kontrast yalnizca yazi/sus katmanindan olculur (yan dosya *.olcum.png)
+    o = os.path.splitext(path)[0] + ".olcum.png"
+    if os.path.exists(o):
+        d.info["olcum"] = Image.open(o).convert("RGBA")
+    return d
 
 
 def _coef(dst, src):
@@ -65,7 +70,7 @@ def kumas_rengi(mock, p):
 
 def kontrast(design, kumas):
     """Tasarimin opak piksellerinden kumastan belirgin ayrisanlarin orani."""
-    t = design.copy()
+    t = design.info.get("olcum", design).copy()
     t.thumbnail((240, 240))
     a = np.asarray(t).astype(np.float32) / 255
     op = a[..., 3] > 0.5
