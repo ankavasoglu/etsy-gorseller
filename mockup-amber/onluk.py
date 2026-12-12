@@ -56,7 +56,7 @@ def olc(yol):
         cx = (govde[:, 1] + govde[:, 2]) / 2
         k, b0 = np.polyfit(govde[:, 0], cx, 1)
         aci = float(np.degrees(np.arctan(k)))
-        aci = max(-7, min(7, aci))
+        aci = 0.0  # kullanici: yazi hep duz dursun, dondurme yok
         ust_y = y0 + 0.13 * W
         alanlar.append(dict(cx=round(float(k * (ust_y + 0.33 * W) + b0)), ust=round(float(ust_y)), gen=round(0.66 * W), aci=round(aci, 1)))
     alanlar.sort(key=lambda a: a["cx"])
