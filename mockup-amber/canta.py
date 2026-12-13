@@ -55,8 +55,18 @@ def bas(sahne, renk, tasarim, boyut=2000):
     return Image.fromarray(np.clip(a, 0, 255).astype("uint8")).resize((boyut, boyut), Image.LANCZOS), k
 
 if __name__ == "__main__":
-    tas, cik = sys.argv[2], sys.argv[3]
-    sh = Image.new("RGB", (4 * 600, 600))
-    for i, r in enumerate(["Black", "Navy", "Maroon", "Brown"]):
-        im, k = bas(i + 1, r, tas, 600); print(i + 1, r, k); sh.paste(im, (i * 600, 0))
-    sh.save(cik, quality=88)
+    # python3 canta.py ilan SKU tasarim.png  -> cikti/SKU/1..8.jpg (8 sahne, renkler donusumlu)
+    # python3 canta.py test tasarim.png cikti.jpg
+    R = ["Black", "Navy", "Maroon", "Brown"]
+    if sys.argv[1] == "ilan":
+        sku, tas = sys.argv[2:4]; kay = int(sys.argv[4]) if len(sys.argv) > 4 else 0
+        cik = os.path.join(os.path.dirname(os.path.abspath(__file__)), "cikti", sku); os.makedirs(cik, exist_ok=True)
+        sira = [(1 + (i + kay * 3) % 8) for i in range(8)]
+        for i, s_ in enumerate(sira, 1):
+            bas(s_, R[(i - 1 + kay) % 4], tas)[0].save(os.path.join(cik, f"{i}.jpg"), quality=90)
+    else:
+        tas, cik = sys.argv[2], sys.argv[3]
+        sh = Image.new("RGB", (8 * 500, 500))
+        for i in range(8):
+            im, k = bas(i + 1, R[i % 4], tas, 500); print(i + 1, k); sh.paste(im, (i * 500, 0))
+        sh.save(cik, quality=88)
