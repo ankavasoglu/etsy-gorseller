@@ -37,8 +37,6 @@ def renkler(kod):
 
 def poz(kod, renk):
     m = MOCK[kod]
-    if renk in m.get("renk_pozlar", {}):  # kare bazinda olcum: yaka ortasi + yakanin 4 parmak alti
-        return m["renk_pozlar"][renk]
     return m["pozlar"][m["renk_poz"][renk]] if "pozlar" in m else m["poz"]
 
 
@@ -90,11 +88,9 @@ def bas(mock, design, p, opak=0.96):
     gen = p["gen"] * W
     yuk_max = gen * 1.22
     s = min(gen / design.width, yuk_max / design.height)
-    cx, ust = p["cx"] * W, p["ust"] * H
-    if "alt" in p:  # el, fincan vb. baslamadan once bitsin: ust sabit, tasarim kuculur
-        s = min(s, (p["alt"] * H - ust) / design.height)
     dw, dh = design.width * s, design.height * s
-    aci = 0.0  # kural: tasarim asla dondurulmez
+    cx, ust = p["cx"] * W, p["ust"] * H
+    aci = np.deg2rad(p.get("aci", 0))
     kose = [(-dw / 2, 0), (dw / 2, 0), (dw / 2, dh), (-dw / 2, dh)]
     quad = [(cx + x * np.cos(aci) - y * np.sin(aci), ust + x * np.sin(aci) + y * np.cos(aci)) for x, y in kose]
     src = [(0, 0), (design.width, 0), (design.width, design.height), (0, design.height)]
