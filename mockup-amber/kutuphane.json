@@ -1,28 +1,1016 @@
 {
- "_aciklama": "Satin alinan mockup paketi (Whole Shop Bundle). Bos fotograflar lisans geregi repoda DEGIL; MOCKUP_KUTUPHANE klasorunde <kod>/<renk>.jpg (2000x2000). Olculer karenin orani: cx = yaka merkezi, ust = tasarimin ustu, gen = tasarim genisligi, aci = derece.",
- "satilan_renkler": ["white", "black", "navy", "sand", "natural", "sport-grey", "red", "royal", "forest-green", "light-pink", "maroon", "light-blue", "military-green", "charcoal"],
+ "_aciklama": "Satin alinan mockup paketi (Whole Shop Bundle). Bos fotograflar lisans geregi repoda DEGIL; MOCKUP_KUTUPHANE klasorunde <kod>/<renk>.jpg (2000x2000). Olculer karenin orani: cx = yaka merkezi, ust = tasarimin ustu, gen = tasarim genisligi, alt = tasarimin inebilecegi en alt nokta.",
+ "satilan_renkler": [
+  "white",
+  "black",
+  "navy",
+  "sand",
+  "natural",
+  "sport-grey",
+  "red",
+  "royal",
+  "forest-green",
+  "light-pink",
+  "maroon",
+  "light-blue",
+  "military-green",
+  "charcoal"
+ ],
  "mockuplar": {
-  "erkek54": {"ad": "Erkek, salon", "urun": "tshirt", "tur": "kapak", "kisi": "erkek", "poz": {"cx": 0.500, "ust": 0.225, "gen": 0.345}},
-  "kadin32": {"ad": "Kadin, bahce", "urun": "tshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.520, "ust": 0.295, "gen": 0.335}},
-  "erkek4": {"ad": "Erkek, 4 sahne", "urun": "tshirt", "tur": "kapak", "kisi": "erkek",
-   "pozlar": {
-    "duvar": {"cx": 0.515, "ust": 0.375, "gen": 0.275},
-    "tabela": {"cx": 0.512, "ust": 0.355, "gen": 0.295},
-    "loft": {"cx": 0.525, "ust": 0.375, "gen": 0.315},
-    "kahve": {"cx": 0.512, "ust": 0.365, "gen": 0.270}
+  "erkek54": {
+   "ad": "Erkek, salon",
+   "urun": "tshirt",
+   "tur": "kapak",
+   "kisi": "erkek",
+   "poz": {
+    "cx": 0.5,
+    "ust": 0.225,
+    "gen": 0.345
    },
-   "renk_poz": {"black": "duvar", "light-pink": "duvar", "maroon": "duvar", "red": "duvar", "white": "duvar",
-    "light-blue": "tabela", "natural": "tabela", "navy": "tabela", "royal": "tabela",
-    "charcoal": "loft", "sand": "loft", "sport-grey": "loft",
-    "forest-green": "kahve", "military-green": "kahve"}},
-  "kadin15": {"ad": "Kadin, studyo", "urun": "tshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.500, "ust": 0.405, "gen": 0.330}},
-  "cocuk": {"ad": "Cocuk, duz serim", "urun": "cocuk", "tur": "kapak", "kisi": "cocuk", "poz": {"cx": 0.540, "ust": 0.285, "gen": 0.420, "aci": 0}},
-  "sw16": {"ad": "Sweatshirt, kadin notr", "urun": "sweatshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.552, "ust": 0.275, "gen": 0.370}},
-  "sw10": {"ad": "Sweatshirt, kadin kahve", "urun": "sweatshirt", "tur": "kapak", "kisi": "kadin", "poz": {"cx": 0.508, "ust": 0.285, "gen": 0.370}},
-  "selfie": {"ad": "Kadin, ayna selfie", "urun": "tshirt", "tur": "ic", "kisi": "kadin", "poz": {"cx": 0.500, "ust": 0.270, "gen": 0.270, "aci": -4}},
-  "baba": {"ad": "Baba ve bebek", "urun": "tshirt", "tur": "ic", "kisi": "aile", "renkler": ["white"], "poz": {"cx": 0.400, "ust": 0.405, "gen": 0.310}},
-  "sw14": {"ad": "Sweatshirt, duz serim Halloween", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.548, "ust": 0.320, "gen": 0.400, "aci": 0}},
-  "sw15": {"ad": "Sweatshirt, Halloween", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.660, "ust": 0.230, "gen": 0.360}},
-  "sw17": {"ad": "Sweatshirt, Halloween kupa", "urun": "sweatshirt", "tur": "ic", "sezon": "halloween", "poz": {"cx": 0.520, "ust": 0.330, "gen": 0.350}}
- }
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "charcoal": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "forest-green": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "light-pink": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "maroon": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "natural": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "navy": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "red": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "royal": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "sand": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    },
+    "white": {
+     "cx": 0.4905,
+     "ust": 0.2581,
+     "gen": 0.33,
+     "yaka": [
+      981,
+      278
+     ]
+    }
+   }
+  },
+  "kadin32": {
+   "ad": "Kadin, bahce",
+   "urun": "tshirt",
+   "tur": "kapak",
+   "kisi": "kadin",
+   "poz": {
+    "cx": 0.52,
+    "ust": 0.295,
+    "gen": 0.335
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.526,
+     "ust": 0.3417,
+     "gen": 0.335,
+     "yaka": [
+      1052,
+      467
+     ]
+    },
+    "forest-green": {
+     "cx": 0.527,
+     "ust": 0.3412,
+     "gen": 0.335,
+     "yaka": [
+      1054,
+      466
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5265,
+     "ust": 0.3407,
+     "gen": 0.335,
+     "yaka": [
+      1053,
+      465
+     ]
+    },
+    "maroon": {
+     "cx": 0.526,
+     "ust": 0.3417,
+     "gen": 0.335,
+     "yaka": [
+      1052,
+      467
+     ]
+    },
+    "natural": {
+     "cx": 0.527,
+     "ust": 0.3412,
+     "gen": 0.335,
+     "yaka": [
+      1054,
+      466
+     ]
+    },
+    "navy": {
+     "cx": 0.5265,
+     "ust": 0.3422,
+     "gen": 0.335,
+     "yaka": [
+      1053,
+      468
+     ]
+    },
+    "red": {
+     "cx": 0.526,
+     "ust": 0.3417,
+     "gen": 0.335,
+     "yaka": [
+      1052,
+      467
+     ]
+    },
+    "royal": {
+     "cx": 0.5255,
+     "ust": 0.3422,
+     "gen": 0.335,
+     "yaka": [
+      1051,
+      468
+     ]
+    },
+    "sand": {
+     "cx": 0.5275,
+     "ust": 0.3407,
+     "gen": 0.335,
+     "yaka": [
+      1055,
+      465
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.524,
+     "ust": 0.3438,
+     "gen": 0.335,
+     "yaka": [
+      1048,
+      471
+     ]
+    },
+    "white": {
+     "cx": 0.526,
+     "ust": 0.3417,
+     "gen": 0.335,
+     "yaka": [
+      1052,
+      467
+     ]
+    }
+   }
+  },
+  "erkek4": {
+   "ad": "Erkek, 4 sahne",
+   "urun": "tshirt",
+   "tur": "kapak",
+   "kisi": "erkek",
+   "pozlar": {
+    "duvar": {
+     "cx": 0.515,
+     "ust": 0.375,
+     "gen": 0.275
+    },
+    "tabela": {
+     "cx": 0.512,
+     "ust": 0.355,
+     "gen": 0.295
+    },
+    "loft": {
+     "cx": 0.525,
+     "ust": 0.375,
+     "gen": 0.315
+    },
+    "kahve": {
+     "cx": 0.512,
+     "ust": 0.365,
+     "gen": 0.27
+    }
+   },
+   "renk_poz": {
+    "black": "duvar",
+    "light-pink": "duvar",
+    "maroon": "duvar",
+    "red": "duvar",
+    "white": "duvar",
+    "light-blue": "tabela",
+    "natural": "tabela",
+    "navy": "tabela",
+    "royal": "tabela",
+    "charcoal": "loft",
+    "sand": "loft",
+    "sport-grey": "loft",
+    "forest-green": "kahve",
+    "military-green": "kahve"
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.5085,
+     "ust": 0.4181,
+     "gen": 0.275,
+     "yaka": [
+      1017,
+      663
+     ]
+    },
+    "charcoal": {
+     "cx": 0.5335,
+     "ust": 0.4721,
+     "gen": 0.285,
+     "yaka": [
+      1067,
+      745
+     ]
+    },
+    "forest-green": {
+     "cx": 0.4855,
+     "ust": 0.4333,
+     "gen": 0.27,
+     "yaka": [
+      971,
+      702
+     ]
+    },
+    "light-blue": {
+     "cx": 0.5205,
+     "ust": 0.4163,
+     "gen": 0.275,
+     "yaka": [
+      1041,
+      668
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5085,
+     "ust": 0.4181,
+     "gen": 0.275,
+     "yaka": [
+      1017,
+      663
+     ]
+    },
+    "maroon": {
+     "cx": 0.5085,
+     "ust": 0.4181,
+     "gen": 0.275,
+     "yaka": [
+      1017,
+      663
+     ]
+    },
+    "military-green": {
+     "cx": 0.4855,
+     "ust": 0.4328,
+     "gen": 0.27,
+     "yaka": [
+      971,
+      701
+     ]
+    },
+    "natural": {
+     "cx": 0.52,
+     "ust": 0.4153,
+     "gen": 0.275,
+     "yaka": [
+      1040,
+      666
+     ]
+    },
+    "navy": {
+     "cx": 0.521,
+     "ust": 0.4163,
+     "gen": 0.275,
+     "yaka": [
+      1042,
+      668
+     ]
+    },
+    "red": {
+     "cx": 0.5085,
+     "ust": 0.4181,
+     "gen": 0.275,
+     "yaka": [
+      1017,
+      663
+     ]
+    },
+    "royal": {
+     "cx": 0.521,
+     "ust": 0.4168,
+     "gen": 0.275,
+     "yaka": [
+      1042,
+      669
+     ]
+    },
+    "sand": {
+     "cx": 0.5305,
+     "ust": 0.4461,
+     "gen": 0.285,
+     "yaka": [
+      1061,
+      693
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.5265,
+     "ust": 0.4511,
+     "gen": 0.285,
+     "yaka": [
+      1053,
+      703
+     ]
+    },
+    "white": {
+     "cx": 0.5085,
+     "ust": 0.4181,
+     "gen": 0.275,
+     "yaka": [
+      1017,
+      663
+     ]
+    }
+   }
+  },
+  "kadin15": {
+   "ad": "Kadin, studyo",
+   "urun": "tshirt",
+   "tur": "kapak",
+   "kisi": "kadin",
+   "poz": {
+    "cx": 0.5,
+    "ust": 0.405,
+    "gen": 0.33
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.494,
+     "ust": 0.4054,
+     "gen": 0.33,
+     "yaka": [
+      988,
+      616
+     ]
+    },
+    "light-blue": {
+     "cx": 0.5385,
+     "ust": 0.4009,
+     "gen": 0.33,
+     "yaka": [
+      1077,
+      607
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5155,
+     "ust": 0.3919,
+     "gen": 0.33,
+     "yaka": [
+      1031,
+      589
+     ]
+    },
+    "maroon": {
+     "cx": 0.501,
+     "ust": 0.4029,
+     "gen": 0.33,
+     "yaka": [
+      1002,
+      611
+     ]
+    },
+    "military-green": {
+     "cx": 0.5025,
+     "ust": 0.3974,
+     "gen": 0.33,
+     "yaka": [
+      1005,
+      600
+     ]
+    },
+    "navy": {
+     "cx": 0.534,
+     "ust": 0.3989,
+     "gen": 0.33,
+     "yaka": [
+      1068,
+      603
+     ]
+    },
+    "red": {
+     "cx": 0.507,
+     "ust": 0.3919,
+     "gen": 0.33,
+     "yaka": [
+      1014,
+      589
+     ]
+    },
+    "royal": {
+     "cx": 0.537,
+     "ust": 0.3914,
+     "gen": 0.33,
+     "yaka": [
+      1074,
+      588
+     ]
+    },
+    "sand": {
+     "cx": 0.507,
+     "ust": 0.3969,
+     "gen": 0.33,
+     "yaka": [
+      1014,
+      599
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.53,
+     "ust": 0.3659,
+     "gen": 0.33,
+     "yaka": [
+      1060,
+      537
+     ]
+    },
+    "white": {
+     "cx": 0.5045,
+     "ust": 0.4034,
+     "gen": 0.33,
+     "yaka": [
+      1009,
+      612
+     ]
+    }
+   }
+  },
+  "cocuk": {
+   "ad": "Cocuk, duz serim",
+   "urun": "cocuk",
+   "tur": "kapak",
+   "kisi": "cocuk",
+   "poz": {
+    "cx": 0.54,
+    "ust": 0.285,
+    "gen": 0.42
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.4975,
+     "ust": 0.331,
+     "gen": 0.42,
+     "yaka": [
+      995,
+      207
+     ]
+    },
+    "forest-green": {
+     "cx": 0.528,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1056,
+      218
+     ]
+    },
+    "light-blue": {
+     "cx": 0.528,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1056,
+      218
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5275,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1055,
+      214
+     ]
+    },
+    "navy": {
+     "cx": 0.529,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1058,
+      219
+     ]
+    },
+    "red": {
+     "cx": 0.5305,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1061,
+      220
+     ]
+    },
+    "royal": {
+     "cx": 0.5285,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1057,
+      221
+     ]
+    },
+    "sand": {
+     "cx": 0.527,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1054,
+      211
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.528,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1056,
+      215
+     ]
+    },
+    "white": {
+     "cx": 0.527,
+     "ust": 0.332,
+     "gen": 0.42,
+     "yaka": [
+      1054,
+      215
+     ]
+    }
+   }
+  },
+  "sw16": {
+   "ad": "Sweatshirt, kadin notr",
+   "urun": "sweatshirt",
+   "tur": "kapak",
+   "kisi": "kadin",
+   "poz": {
+    "cx": 0.552,
+    "ust": 0.275,
+    "gen": 0.37
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.566,
+     "ust": 0.3309,
+     "gen": 0.37,
+     "yaka": [
+      1132,
+      345
+     ]
+    },
+    "dark-heather": {
+     "cx": 0.5655,
+     "ust": 0.3324,
+     "gen": 0.37,
+     "yaka": [
+      1131,
+      348
+     ]
+    },
+    "forest-green": {
+     "cx": 0.5655,
+     "ust": 0.3314,
+     "gen": 0.37,
+     "yaka": [
+      1131,
+      346
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5655,
+     "ust": 0.3304,
+     "gen": 0.37,
+     "yaka": [
+      1131,
+      344
+     ]
+    },
+    "maroon": {
+     "cx": 0.565,
+     "ust": 0.3304,
+     "gen": 0.37,
+     "yaka": [
+      1130,
+      344
+     ]
+    },
+    "navy": {
+     "cx": 0.566,
+     "ust": 0.3309,
+     "gen": 0.37,
+     "yaka": [
+      1132,
+      345
+     ]
+    },
+    "red": {
+     "cx": 0.5665,
+     "ust": 0.3314,
+     "gen": 0.37,
+     "yaka": [
+      1133,
+      346
+     ]
+    },
+    "sand": {
+     "cx": 0.565,
+     "ust": 0.3304,
+     "gen": 0.37,
+     "yaka": [
+      1130,
+      344
+     ]
+    },
+    "sport-grey": {
+     "cx": 0.5655,
+     "ust": 0.3309,
+     "gen": 0.37,
+     "yaka": [
+      1131,
+      345
+     ]
+    },
+    "white": {
+     "cx": 0.564,
+     "ust": 0.3309,
+     "gen": 0.37,
+     "yaka": [
+      1128,
+      345
+     ]
+    }
+   }
+  },
+  "sw10": {
+   "ad": "Sweatshirt, kadin kahve",
+   "urun": "sweatshirt",
+   "tur": "kapak",
+   "kisi": "kadin",
+   "poz": {
+    "cx": 0.508,
+    "ust": 0.285,
+    "gen": 0.37
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.491,
+     "ust": 0.3515,
+     "gen": 0.4,
+     "yaka": [
+      982,
+      360
+     ],
+     "alt": 0.635
+    },
+    "dark-heather": {
+     "cx": 0.4915,
+     "ust": 0.352,
+     "gen": 0.4,
+     "yaka": [
+      983,
+      361
+     ],
+     "alt": 0.635
+    },
+    "forest-green": {
+     "cx": 0.4945,
+     "ust": 0.3525,
+     "gen": 0.4,
+     "yaka": [
+      989,
+      362
+     ],
+     "alt": 0.635
+    },
+    "light-pink": {
+     "cx": 0.492,
+     "ust": 0.351,
+     "gen": 0.4,
+     "yaka": [
+      984,
+      359
+     ],
+     "alt": 0.635
+    },
+    "maroon": {
+     "cx": 0.492,
+     "ust": 0.3515,
+     "gen": 0.4,
+     "yaka": [
+      984,
+      360
+     ],
+     "alt": 0.635
+    },
+    "navy": {
+     "cx": 0.498,
+     "ust": 0.352,
+     "gen": 0.4,
+     "yaka": [
+      996,
+      361
+     ],
+     "alt": 0.635
+    },
+    "red": {
+     "cx": 0.4905,
+     "ust": 0.3525,
+     "gen": 0.4,
+     "yaka": [
+      981,
+      362
+     ],
+     "alt": 0.635
+    },
+    "sand": {
+     "cx": 0.491,
+     "ust": 0.3525,
+     "gen": 0.4,
+     "yaka": [
+      982,
+      362
+     ],
+     "alt": 0.635
+    },
+    "sport-grey": {
+     "cx": 0.4905,
+     "ust": 0.3515,
+     "gen": 0.4,
+     "yaka": [
+      981,
+      360
+     ],
+     "alt": 0.635
+    },
+    "white": {
+     "cx": 0.496,
+     "ust": 0.3535,
+     "gen": 0.4,
+     "yaka": [
+      992,
+      364
+     ],
+     "alt": 0.635
+    }
+   }
+  },
+  "selfie": {
+   "ad": "Kadin, ayna selfie",
+   "urun": "tshirt",
+   "tur": "ic",
+   "kisi": "kadin",
+   "poz": {
+    "cx": 0.5,
+    "ust": 0.27,
+    "gen": 0.27
+   },
+   "renk_pozlar": {
+    "black": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    },
+    "light-pink": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    },
+    "navy": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    },
+    "red": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    },
+    "sand": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    },
+    "white": {
+     "cx": 0.5105,
+     "ust": 0.3034,
+     "gen": 0.27,
+     "yaka": [
+      1021,
+      412
+     ]
+    }
+   }
+  },
+  "baba": {
+   "ad": "Baba ve bebek",
+   "urun": "tshirt",
+   "tur": "ic",
+   "kisi": "aile",
+   "renkler": [
+    "white"
+   ],
+   "poz": {
+    "cx": 0.4,
+    "ust": 0.405,
+    "gen": 0.31
+   },
+   "renk_pozlar": {
+    "white": {
+     "cx": 0.4095,
+     "ust": 0.4422,
+     "gen": 0.31,
+     "yaka": [
+      819,
+      668
+     ]
+    }
+   }
+  },
+  "sw14": {
+   "ad": "Sweatshirt, duz serim Halloween",
+   "urun": "sweatshirt",
+   "tur": "ic",
+   "sezon": "halloween",
+   "poz": {
+    "cx": 0.548,
+    "ust": 0.32,
+    "gen": 0.4
+   },
+   "renk_pozlar": {
+    "white": {
+     "cx": 0.574,
+     "ust": 0.385,
+     "gen": 0.34,
+     "yaka": [
+      1148,
+      291
+     ]
+    }
+   }
+  },
+  "sw15": {
+   "ad": "Sweatshirt, Halloween",
+   "urun": "sweatshirt",
+   "tur": "ic",
+   "sezon": "halloween",
+   "poz": {
+    "cx": 0.66,
+    "ust": 0.23,
+    "gen": 0.36
+   },
+   "renk_pozlar": {
+    "white": {
+     "cx": 0.6615,
+     "ust": 0.2947,
+     "gen": 0.36,
+     "yaka": [
+      1323,
+      239
+     ]
+    }
+   }
+  },
+  "sw17": {
+   "ad": "Sweatshirt, Halloween kupa",
+   "urun": "sweatshirt",
+   "tur": "ic",
+   "sezon": "halloween",
+   "poz": {
+    "cx": 0.52,
+    "ust": 0.33,
+    "gen": 0.35
+   },
+   "renk_pozlar": {
+    "white": {
+     "cx": 0.5475,
+     "ust": 0.3893,
+     "gen": 0.35,
+     "yaka": [
+      1095,
+      473
+     ]
+    }
+   }
+  }
+ },
+ "_olcum": "2026-12-13: her kare (renk) ayri olculdu. renk_pozlar: cx = yaka ortasi, ust = yakanin 4 parmak (~3 inc) alti, yaka = [yaka ortasi x, ic yaka alt noktasi y] (2000 px). Tasarim asla dondurulmez."
 }
