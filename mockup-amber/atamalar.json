@@ -28,7 +28,17 @@
   "H1-PX07",
   "H1-PX08",
   "H1-PX09",
-  "H1-PX10"
+  "H1-PX10",
+  "H1-TY01",
+  "H1-TY02",
+  "H1-TY03",
+  "H1-TY04",
+  "H1-TY05",
+  "H1-TY06",
+  "H1-TY07",
+  "H1-TY08",
+  "H1-TY09",
+  "H1-TY10"
  ],
  "ilan": {
   "H1-PH04": {
@@ -948,6 +958,270 @@
     [
      "sw10",
      "maroon"
+    ]
+   ]
+  },
+  "H1-TY01": {
+   "kapak": [
+    "erkek4",
+    "charcoal"
+   ],
+   "ic": [
+    [
+     "erkek54",
+     "sand"
+    ],
+    [
+     "kadin32",
+     "red"
+    ],
+    [
+     "erkek4",
+     "maroon"
+    ],
+    [
+     "kadin15",
+     "military-green"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "light-pink"
+    ]
+   ]
+  },
+  "H1-TY02": {
+   "kapak": [
+    "kadin32",
+    "black"
+   ],
+   "ic": [
+    [
+     "kadin15",
+     "navy"
+    ],
+    [
+     "sw16",
+     "white"
+    ],
+    [
+     "sw10",
+     "sand"
+    ],
+    [
+     "selfie",
+     "light-pink"
+    ]
+   ]
+  },
+  "H1-TY03": {
+   "kapak": [
+    "kadin15",
+    "navy"
+   ],
+   "ic": [
+    [
+     "sw16",
+     "sand"
+    ],
+    [
+     "sw10",
+     "maroon"
+    ],
+    [
+     "selfie",
+     "light-pink"
+    ],
+    [
+     "kadin32",
+     "sport-grey"
+    ]
+   ]
+  },
+  "H1-TY04": {
+   "kapak": [
+    "kadin32",
+    "sand"
+   ],
+   "ic": [
+    [
+     "kadin15",
+     "white"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "light-pink"
+    ],
+    [
+     "selfie",
+     "black"
+    ]
+   ]
+  },
+  "H1-TY05": {
+   "kapak": [
+    "kadin15",
+    "military-green"
+   ],
+   "ic": [
+    [
+     "sw16",
+     "black"
+    ],
+    [
+     "sw10",
+     "white"
+    ],
+    [
+     "selfie",
+     "sand"
+    ],
+    [
+     "kadin32",
+     "navy"
+    ]
+   ]
+  },
+  "H1-TY06": {
+   "kapak": [
+    "erkek4",
+    "maroon"
+   ],
+   "ic": [
+    [
+     "sw10",
+     "sand"
+    ],
+    [
+     "cocuk",
+     "navy"
+    ],
+    [
+     "selfie",
+     "black"
+    ],
+    [
+     "baba",
+     "white"
+    ],
+    [
+     "erkek54",
+     "forest-green"
+    ],
+    [
+     "kadin32",
+     "sport-grey"
+    ]
+   ]
+  },
+  "H1-TY07": {
+   "kapak": [
+    "kadin32",
+    "sport-grey"
+   ],
+   "ic": [
+    [
+     "selfie",
+     "sand"
+    ],
+    [
+     "kadin15",
+     "light-pink"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "red"
+    ]
+   ]
+  },
+  "H1-TY08": {
+   "kapak": [
+    "erkek54",
+    "forest-green"
+   ],
+   "ic": [
+    [
+     "selfie",
+     "black"
+    ],
+    [
+     "kadin32",
+     "red"
+    ],
+    [
+     "erkek4",
+     "charcoal"
+    ],
+    [
+     "kadin15",
+     "military-green"
+    ],
+    [
+     "sw16",
+     "white"
+    ],
+    [
+     "sw10",
+     "navy"
+    ]
+   ]
+  },
+  "H1-TY09": {
+   "kapak": [
+    "kadin15",
+    "light-pink"
+   ],
+   "ic": [
+    [
+     "kadin32",
+     "white"
+    ],
+    [
+     "sw16",
+     "sand"
+    ],
+    [
+     "sw10",
+     "maroon"
+    ],
+    [
+     "selfie",
+     "red"
+    ]
+   ]
+  },
+  "H1-TY10": {
+   "kapak": [
+    "kadin32",
+    "royal"
+   ],
+   "ic": [
+    [
+     "kadin15",
+     "maroon"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "light-pink"
+    ],
+    [
+     "selfie",
+     "black"
     ]
    ]
   }

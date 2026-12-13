@@ -188,6 +188,10 @@ def kapak_sec(sku, tasarimlar, urun="tshirt", kisi=None):
     for k2 in sirali:
         if len(ic) == 6:
             break
+        if kisi == "kadin" and MOCK[k2].get("kisi") in ("erkek", "aile", "cocuk"):
+            continue  # kadin konseptli tasarim yalnizca kadin modelde gorunur
+        if kisi == "erkek" and MOCK[k2].get("kisi") in ("kadin", "cocuk"):
+            continue
         rl = renkler(k2)
         rl = rl[(n * 3) % len(rl):] + rl[:(n * 3) % len(rl)]
         for r2 in rl:
