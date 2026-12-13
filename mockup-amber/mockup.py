@@ -37,7 +37,9 @@ def renkler(kod):
 
 def poz(kod, renk):
     m = MOCK[kod]
-    return m["pozlar"][m["renk_poz"][renk]] if "pozlar" in m else m["poz"]
+    p = m["pozlar"][m["renk_poz"][renk]] if "pozlar" in m else m["poz"]
+    # renk_ozel: kullanicinin tek tek duzelttirdigi kareler (yalniz o renk icin poz farki)
+    return {**p, **m.get("renk_ozel", {}).get(renk, {})}
 
 
 def kirp(path):
