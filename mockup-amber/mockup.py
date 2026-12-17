@@ -187,9 +187,12 @@ def kapak_sec(sku, tasarimlar, urun="tshirt", kisi=None):
     sirali = havuz("ic", "tshirt") + havuz("kapak", "hepsi") + havuz("kapak", "cocuk")
     n = len(at["sira"])
     sirali = sirali[n % len(sirali):] + sirali[:n % len(sirali)]
+    haric = set(filter(None, os.environ.get("MOCKUP_HARIC", "").split(",")))  # or. cocuk,baba (yetiskin mizahi)
     for k2 in sirali:
         if len(ic) == 6:
             break
+        if k2 in haric:
+            continue
         if kisi == "kadin" and MOCK[k2].get("kisi") in ("erkek", "aile", "cocuk"):
             continue  # kadin konseptli tasarim yalnizca kadin modelde gorunur
         if kisi == "erkek" and MOCK[k2].get("kisi") in ("kadin", "cocuk"):
