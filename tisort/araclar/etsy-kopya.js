@@ -18,7 +18,7 @@ window.__go = async (o) => { window.__r = 'calisiyor'; try {
   (o.ek || []).forEach(u => urls.push(o.base + '/' + u));
   const dt = new DataTransfer();
   for (let n = 0; n < urls.length; n++) { const bl = await (await fetch(urls[n])).blob(); dt.items.add(new File([bl], x.sku + '-' + (n + 1) + '.jpg', {type: 'image/jpeg'})); }
-  const inp = [...document.querySelectorAll('input[name=listing-media-upload]')].pop(); inp.files = dt.files; inp.dispatchEvent(new Event('change', {bubbles: true}));
+  const inp = [...document.querySelectorAll('input[name=listing-media-upload]')].pop() || [...document.querySelectorAll('input[type=file]')].pop();  // video yoksa bos durumda adsiz input inp.files = dt.files; inp.dispatchEvent(new Event('change', {bubbles: true}));
   // 3) baslik, aciklama, SKU
   __set(document.querySelector('#listing-title-input'), x.t);
   const ta = document.querySelector('#listing-description-textarea'); let d = ta.value; const k = d.indexOf('\n\n');
