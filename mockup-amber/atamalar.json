@@ -62,7 +62,13 @@
   "H1-VP11",
   "H1-VP12",
   "H1-VP13",
-  "H1-VP14"
+  "H1-VP14",
+  "H1-VP15",
+  "H1-VP17",
+  "H1-VP19",
+  "H1-VP20",
+  "H1-VP16",
+  "H1-VP18"
  ],
  "ilan": {
   "H1-PH04": {
@@ -1965,6 +1971,166 @@
     ],
     [
      "sw10",
+     "white"
+    ]
+   ]
+  },
+  "H1-VP15": {
+   "kapak": [
+    "erkek4",
+    "royal"
+   ],
+   "ic": [
+    [
+     "selfie",
+     "sand"
+    ],
+    [
+     "erkek54",
+     "natural"
+    ],
+    [
+     "kadin32",
+     "navy"
+    ],
+    [
+     "erkek4",
+     "light-pink"
+    ],
+    [
+     "kadin15",
+     "maroon"
+    ],
+    [
+     "sw16",
+     "black"
+    ]
+   ]
+  },
+  "H1-VP17": {
+   "kapak": [
+    "erkek4",
+    "light-pink"
+   ],
+   "ic": [
+    [
+     "erkek54",
+     "black"
+    ],
+    [
+     "erkek4",
+     "charcoal"
+    ]
+   ]
+  },
+  "H1-VP19": {
+   "kapak": [
+    "kadin32",
+    "natural"
+   ],
+   "ic": [
+    [
+     "erkek54",
+     "sand"
+    ],
+    [
+     "erkek4",
+     "military-green"
+    ],
+    [
+     "kadin15",
+     "red"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "light-pink"
+    ],
+    [
+     "selfie",
+     "black"
+    ]
+   ]
+  },
+  "H1-VP20": {
+   "kapak": [
+    "erkek54",
+    "red"
+   ],
+   "ic": [
+    [
+     "kadin32",
+     "black"
+    ],
+    [
+     "erkek4",
+     "navy"
+    ],
+    [
+     "kadin15",
+     "white"
+    ],
+    [
+     "sw16",
+     "sand"
+    ],
+    [
+     "sw10",
+     "maroon"
+    ],
+    [
+     "selfie",
+     "light-pink"
+    ]
+   ]
+  },
+  "H1-VP16": {
+   "kapak": [
+    "kadin15",
+    "light-blue"
+   ],
+   "ic": [
+    [
+     "sw16",
+     "sand"
+    ],
+    [
+     "sw10",
+     "maroon"
+    ],
+    [
+     "selfie",
+     "light-pink"
+    ],
+    [
+     "kadin32",
+     "sport-grey"
+    ]
+   ]
+  },
+  "H1-VP18": {
+   "kapak": [
+    "kadin32",
+    "black"
+   ],
+   "ic": [
+    [
+     "kadin15",
+     "light-pink"
+    ],
+    [
+     "sw16",
+     "forest-green"
+    ],
+    [
+     "sw10",
+     "red"
+    ],
+    [
+     "selfie",
      "white"
     ]
    ]

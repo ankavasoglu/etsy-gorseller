@@ -147,7 +147,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "No text needed, just upload the photo. Add PREVIEW here if you want a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP16",
@@ -157,7 +157,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "Type Dog or Cat and any text changes, or write: same as photo. Add PREVIEW for a proof.",
-  "n": 0
+  "n": 5
  },
  {
   "sku": "H1-VP17",
@@ -167,7 +167,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "Optional: type text changes (example: I'm dating way). Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 3
  },
  {
   "sku": "H1-VP18",
@@ -177,7 +177,7 @@
   "ek": "Upload 1 to 4 photos (one face in each works best).",
   "files": 4,
   "pers": "Type who it is for (Mom's, Grandma's, Dad's...). Upload 1 to 4 photos. Add PREVIEW for a proof.",
-  "n": 0
+  "n": 5
  },
  {
   "sku": "H1-VP19",
@@ -187,7 +187,7 @@
   "ek": "Upload 2 photos (one face in each works best).",
   "files": 2,
   "pers": "Type your year (example: Est. 2019). Upload 2 photos. Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP20",
@@ -197,6 +197,6 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "No text needed, just upload the photo. Add PREVIEW here if you want a proof first.",
-  "n": 0
+  "n": 7
  }
 ]
