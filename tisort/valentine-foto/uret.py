@@ -11,10 +11,10 @@ sys.path.insert(0, os.path.join(K, '..', 'foto-seri2'))
 import uret as B
 from uret import T, yay, kalp, yildiz, parilti, daire, cizgi, pati, yuz, rozet, yan, yigin, serp, tuval, kirp, hx, sekil, boya
 
-R1 = dict(koyu=dict(y='#b3172e', a='#f08fa0'), acik=dict(y='#fff1f3', a='#ff6b81'))      # kirmizi / pembe
+R1 = dict(koyu=dict(y='#b3172e', a='#e0526b'), acik=dict(y='#fff1f3', a='#ff6b81'))      # kirmizi / pembe
 R2 = dict(koyu=dict(y='#7a1232', a='#d9566f'), acik=dict(y='#fde8ec', a='#ff8fa3'))      # bordo
 R3 = dict(koyu=dict(y='#222222', a='#e0314b'), acik=dict(y='#ffffff', a='#ff5a73'))      # siyah / kirmizi
-R4 = dict(koyu=dict(y='#c2185b', a='#f48fb1'), acik=dict(y='#ffe3ee', a='#ff80ab'))      # fusya
+R4 = dict(koyu=dict(y='#c2185b', a='#e85a94'), acik=dict(y='#ffe3ee', a='#ff80ab'))      # fusya
 R5 = dict(koyu=dict(y='#4a2a1a', a='#c8442b'), acik=dict(y='#f6ead4', a='#ff7a5c'))      # kahve / kiremit
 R6 = dict(koyu=dict(y='#1f3a5f', a='#e0314b'), acik=dict(y='#f4f1ea', a='#ff6b81'))      # lacivert / kirmizi
 PAL = dict(vp01=R3, vp02=R6, vp03=R5, vp04=R6, vp05=R5, vp06=R3, vp07=R1, vp08=R4, vp09=R6, vp10=R5,

@@ -97,7 +97,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "Optional: type your own reward line. Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP11",
@@ -107,7 +107,7 @@
   "ek": "Upload 1 to 4 photos (one face in each works best).",
   "files": 4,
   "pers": "Optional: type your own bottom line. Upload 1 to 4 photos. Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 5
  },
  {
   "sku": "H1-VP12",
@@ -117,7 +117,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "Type the name for the bottom line (example: Mike). Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP13",
@@ -127,7 +127,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "Type the name after Sold to (example: Emily). Add PREVIEW for a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP14",
@@ -137,7 +137,7 @@
   "ek": "One photo per shirt.",
   "files": 1,
   "pers": "No text needed, just upload the photo. Add PREVIEW here if you want a proof first.",
-  "n": 0
+  "n": 7
  },
  {
   "sku": "H1-VP15",
